@@ -1,0 +1,8 @@
+[package]
+name = "pybool"
+version = "0.1.0"
+edition = "2024"
+description = "Tests the Truth Value of a String"
+
+[dependencies]
+clap = { version = "=4.6.6", default-features = false, features = ["derive", "std", "help", "usage", "error-context", "suggestions"] }
